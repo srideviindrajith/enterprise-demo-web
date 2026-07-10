@@ -161,27 +161,6 @@ export default function Home() {
                 Watch Demo
               </Link>
             </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.5 }}
-              className="mt-20 glass rounded-3xl p-4 md:p-8 max-w-5xl mx-auto"
-            >
-              <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#0f0f2a] to-[#1a1a3a] p-1">
-                <img
-                  src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
-                  alt="Enterprise Dashboard Preview"
-                  className="w-full rounded-xl opacity-60"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a1a] via-transparent to-transparent" />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-20 h-20 rounded-full glass flex items-center justify-center cursor-pointer hover:scale-110 transition-transform duration-300">
-                    <Play className="w-8 h-8 text-white ml-1" />
-                  </div>
-                </div>
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
